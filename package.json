@@ -2,7 +2,7 @@
   "name": "najahi-voice",
   "version": "0.1.0",
   "private": false,
-  "description": "Najahi Voice: call a phone number, type a candidate number, hear the exam result in Arabic or French. Twilio Conversation Relay + Claude.",
+  "description": "Najahi Voice: a phone counselor for exam results in Arabic and French. Twilio ConversationRelay + Claude.",
   "type": "module",
   "license": "MIT",
   "engines": { "node": ">=20" },

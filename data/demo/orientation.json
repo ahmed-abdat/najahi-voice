@@ -1,0 +1,23 @@
+{
+  "note": "DEMO DATA. Programme names are generic and every figure is invented, for judges and the demo video. Set ORIENTATION_SNAPSHOT_PATH to use a real snapshot.",
+  "catalogue": [
+    {"code": "D-INFO", "institution": {"ar": "كلية العلوم والتقنيات (تجريبي)", "fr": "Faculté des Sciences et Techniques (démo)"}, "formation": {"ar": "الإعلاميات", "fr": "Informatique"}, "country": "MR", "level": "L1"},
+    {"code": "D-MATH", "institution": {"ar": "كلية العلوم والتقنيات (تجريبي)", "fr": "Faculté des Sciences et Techniques (démo)"}, "formation": {"ar": "الرياضيات", "fr": "Mathématiques"}, "country": "MR", "level": "L1"},
+    {"code": "D-MED", "institution": {"ar": "كلية الطب (تجريبي)", "fr": "Faculté de Médecine (démo)"}, "formation": {"ar": "الطب", "fr": "Médecine"}, "country": "MR", "level": "L1"},
+    {"code": "D-GEST", "institution": {"ar": "كلية الاقتصاد (تجريبي)", "fr": "Faculté d'Économie (démo)"}, "formation": {"ar": "التسيير", "fr": "Gestion"}, "country": "MR", "level": "L1"},
+    {"code": "D-DROIT", "institution": {"ar": "كلية القانون (تجريبي)", "fr": "Faculté de Droit (démo)"}, "formation": {"ar": "القانون", "fr": "Droit"}, "country": "MR", "level": "L1"},
+    {"code": "D-LETT", "institution": {"ar": "كلية الآداب (تجريبي)", "fr": "Faculté des Lettres (démo)"}, "formation": {"ar": "الأدب العربي", "fr": "Lettres arabes"}, "country": "MR", "level": "L1"}
+  ],
+  "references": [
+    {"programCode": "D-MED", "bacType": "SN", "lastAverage": 15.1, "isFull": true},
+    {"programCode": "D-INFO", "bacType": "SN", "lastAverage": 12.4, "isFull": true},
+    {"programCode": "D-INFO", "bacType": "M", "lastAverage": 11.2, "isFull": true},
+    {"programCode": "D-MATH", "bacType": "M", "lastAverage": 10.3, "isFull": false},
+    {"programCode": "D-MATH", "bacType": "SN", "lastAverage": 10.9, "isFull": false},
+    {"programCode": "D-GEST", "bacType": "SN", "lastAverage": 11.0, "isFull": true},
+    {"programCode": "D-GEST", "bacType": "LM", "lastAverage": 10.6, "isFull": true},
+    {"programCode": "D-DROIT", "bacType": "LM", "lastAverage": 10.2, "isFull": false},
+    {"programCode": "D-DROIT", "bacType": "LO", "lastAverage": 10.4, "isFull": false},
+    {"programCode": "D-LETT", "bacType": "LO", "lastAverage": 10.0, "isFull": false}
+  ]
+}

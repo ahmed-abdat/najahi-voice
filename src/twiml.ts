@@ -15,7 +15,7 @@ export function relayTwiml(publicUrl: string, edition: string): string {
 <Response>
   <Connect>
     <ConversationRelay url="${esc(wss)}" language="${arCode}" dtmfDetection="true" interruptible="any"
-      welcomeGreeting="${esc(lines.chooseLanguage)}">
+      welcomeGreeting="${esc(lines.greeting)}">
       <Language code="${arCode}" ttsProvider="ElevenLabs" transcriptionProvider="Deepgram" speechModel="nova-3-general" />
       <Language code="fr-FR" ttsProvider="ElevenLabs" transcriptionProvider="Deepgram" speechModel="nova-3-general" />
       <Parameter name="edition" value="${esc(edition)}" />

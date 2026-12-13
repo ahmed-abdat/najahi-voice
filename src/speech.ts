@@ -2,25 +2,24 @@ import type {Lang, ResultRecord} from './najahi/types.ts';
 
 // Short spoken lines. Keep every sentence short: callers hear it once, on a phone line.
 export const lines = {
-  chooseLanguage: 'مرحبا بك في نجاحي. للعربية اضغط واحد. Bienvenue sur Najahi. Pour le français, appuyez sur deux.',
-  askNumber: {
-    ar: 'أدخل رقم الترشح بلوحة المفاتيح، ثم اضغط على علامة المربع.',
-    fr: 'Tapez votre numéro de candidat sur le clavier, puis appuyez sur dièse.',
+  // Speech first: the caller can just say their number. The keypad stays as the fallback.
+  greeting:
+    'مرحبا بك في نجاحي. قل رقم ترشحك، أو اكتبه ثم اضغط المربع. Pour le français, appuyez sur étoile.',
+  languageSwitched: {
+    ar: 'حسنا، سنكمل بالعربية. ما رقم ترشحك؟',
+    fr: 'D\'accord, on continue en français. Quel est votre numéro de candidat ?',
   },
-  notFound: {
-    ar: 'لم أجد هذا الرقم في نتائج هذه السنة. تأكد من الرقم وحاول مرة أخرى.',
-    fr: "Je n'ai pas trouvé ce numéro dans les résultats de cette année. Vérifiez-le et réessayez.",
+  sorry: {
+    ar: 'عذرا، حدث خلل. أعد المحاولة، أو اكتب رقمك ثم اضغط المربع.',
+    fr: 'Désolé, un problème est survenu. Réessayez, ou tapez votre numéro puis dièse.',
   },
-  dataError: {
-    ar: 'تعذر الوصول إلى النتائج الآن. حاول بعد قليل.',
-    fr: 'Les résultats sont momentanément indisponibles. Réessayez dans un instant.',
+  refusal: {
+    ar: 'لا أستطيع المساعدة في هذا. أستطيع إخبارك بنتيجتك وخياراتك بعد الباكالوريا.',
+    fr: 'Je ne peux pas aider pour cela. Je peux vous donner votre résultat et vos options après le bac.',
   },
-  followUp: {
-    ar: 'يمكنك أن تسألني عن نتيجتك، أو اضغط النجمة لرقم آخر.',
-    fr: "Vous pouvez me poser une question sur ce résultat, ou appuyer sur étoile pour un autre numéro.",
-  },
-  goodbye: {ar: 'بالتوفيق. مع السلامة.', fr: 'Bonne chance. Au revoir.'},
 } as const;
+
+export const langCode = (lang: Lang) => (lang === 'ar' ? process.env.AR_LANG_CODE ?? 'ar-SA' : 'fr-FR');
 
 const decisionText: Record<Lang, Record<string, string>> = {
   ar: {
