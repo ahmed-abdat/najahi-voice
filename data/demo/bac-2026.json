@@ -1,0 +1,6 @@
+{
+  "12345": {"n": "12345", "f": "Mariem Sidi", "a": "مريم سيدي", "s": "SN", "m": 15.42, "d": "admis", "wf": "Nouakchott Ouest", "wa": "انواكشوط الغربية", "sf": "Lycée Démo 1", "sa": "ثانوية التجربة 1", "rw": 3, "tw": 812, "rs": 1, "ts": 64, "rse": 41, "tse": 9120},
+  "23456": {"n": "23456", "f": "Ahmed Cheikh", "a": "أحمد الشيخ", "s": "LM", "m": 9.12, "d": "sessionnaire", "wf": "Trarza", "wa": "اترارزة", "sf": "Lycée Démo 2", "sa": "ثانوية التجربة 2"},
+  "34567": {"n": "34567", "f": "Fatimetou Mohamed", "a": "فاطمة محمد", "s": "M", "m": 17.8, "d": "admis", "wf": "Hodh Ech Chargui", "wa": "الحوض الشرقي", "sf": "Lycée Démo 3", "sa": "ثانوية التجربة 3", "rw": 1, "tw": 140, "rs": 1, "ts": 22, "rse": 2, "tse": 1830},
+  "45678": {"n": "45678", "f": "Sidi Ely", "a": "سيدي اعل", "s": "SN", "m": 6.4, "d": "ajourne", "wf": "Assaba", "wa": "لعصابة", "sf": "Lycée Démo 4", "sa": "ثانوية التجربة 4"}
+}
