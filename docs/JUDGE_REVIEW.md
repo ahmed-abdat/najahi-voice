@@ -30,7 +30,7 @@ Most entries will be English support bots, appointment bookers and sales callers
 | Speech to text | Deepgram nova-3 Arabic; compare with Google on day 1 | No provider supports Hassaniya. Mitigation: read numbers back, keypad always works. |
 | Text to speech | ElevenLabs default; compare Arabic voices on day 1 | The voice is most of the Design score. Pick by ear with real users. |
 | Results data | Najahi public files, read-only; demo data for judges | Judges can't know real candidate numbers, and the video must show no real student. |
-| Orientation data | Demo file in the repo; real snapshot only if you decide | The real snapshot is official public programme data, but copying it into a public repo is your decision. |
+| Orientation data | Official MESRS snapshot in the repo (Ahmed's decision, Dec 13) | Public programme data with no candidate data. Real figures make the guidance answer credible to judges. |
 | UI | One plain HTML live page, no framework | The product is the phone call. The page exists for the video and judges only. |
 | SMS summary | Stretch only | US numbers need A2P 10DLC registration to text judges, which takes days and can be refused. |
 | WhatsApp follow-up | Stretch, through Agent Connect if the spike goes well | Nice for impact, not needed to score. |

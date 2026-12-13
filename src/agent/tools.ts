@@ -82,6 +82,12 @@ export async function runTool(name: string, input: unknown, ctx: ToolContext): P
     case 'find_programs': {
       const r = ctx.result;
       if (!r?.s || r.m == null) return {error: 'no_result', hint: 'Find the Bac result first.'};
+      if (r.d !== 'admis')
+        return {
+          error: 'not_admitted',
+          decision: r.d,
+          hint: 'Programmes need a passed Bac. Explain the next step for this decision first (complementary session, or retaking).',
+        };
       const programs = await ctx.orientation.match(r.s, r.m, ctx.lang);
       return {
         serie: r.s,

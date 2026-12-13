@@ -7,20 +7,22 @@ import {readFile} from 'node:fs/promises';
  */
 type Snapshot = {
   catalogue: {code: string; institution: {ar: string; fr: string}; formation: {ar: string; fr: string}; country: string}[];
-  references: {programCode: string; bacType: string; lastAverage: number | null; isFull?: boolean}[];
+  references: {programCode: string; bacType: string; lastAverage: number | null; totalOrientations?: number; isFull?: boolean}[];
 };
 
 export type ProgramMatch = {
   programme: string;
   institution: string;
+  country: string; // MR, or the country abroad
   lastAdmittedAverage: number;
+  studentsOriented?: number;
   status: 'within_reach' | 'just_above';
 };
 
 export class Orientation {
   private data: Promise<Snapshot>;
   constructor(path = process.env.ORIENTATION_SNAPSHOT_PATH) {
-    const file = path ? path : new URL('../../data/demo/orientation.json', import.meta.url);
+    const file = path ? path : new URL('../../data/orientation/mesrs-2025.json', import.meta.url);
     this.data = readFile(file, 'utf8').then((t) => JSON.parse(t) as Snapshot);
   }
 
@@ -39,7 +41,9 @@ export class Orientation {
         return {
           programme: p.formation[lang],
           institution: p.institution[lang],
+          country: p.country,
           lastAdmittedAverage: r.lastAverage!,
+          studentsOriented: r.totalOrientations,
           status: r.lastAverage! <= average ? 'within_reach' : 'just_above',
         } as ProgramMatch;
       })

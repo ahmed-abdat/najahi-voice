@@ -37,6 +37,7 @@ Caller ──phone──> Twilio number ──POST /voice (signature checked)─
 ```
 
 - **Speech first, keypad as fallback.** Hassaniya numbers are hard for speech recognition, so the agent reads the number back, and the keypad always works.
+- **Real programme data.** "What can I study?" uses the Ministry of Higher Education's public programme catalogue and last year's last admitted averages per Bac série (186 programmes, 234 references), the same data as Najahi's orientation page. See `data/orientation/SOURCE.md`.
 - **Facts come only from tools.** The agent never invents a grade, rank or programme. Results are official public fields only (no national ID, no birth date).
 - **Streaming.** Claude's text goes to the voice as it is written, so the caller hears the first words quickly.
 - **Safety.** Twilio request signatures are verified, one call can look up at most 3 numbers, and Claude calls use server-side fallbacks (`server-side-fallback-2026-07-01`): if a safety classifier declines a request, the API retries it on a fallback model.
@@ -79,7 +80,7 @@ In the Twilio Console, set the number's "A call comes in" webhook to `POST https
 | `DATA_SOURCE` | `demo` (synthetic) or `najahi` (Najahi's public result files) |
 | `NAJAHI_DATA_BASE` | Base URL of Najahi's public result files |
 | `DEFAULT_EDITION` | Exam edition, for example `bac-2026` |
-| `ORIENTATION_SNAPSHOT_PATH` | Programme data; empty uses `data/demo/orientation.json` (invented figures) |
+| `ORIENTATION_SNAPSHOT_PATH` | Programme data; empty uses `data/orientation/mesrs-2025.json` (official public data, see its SOURCE.md) |
 | `ANTHROPIC_API_KEY` | Claude API key |
 | `CLAUDE_MODEL` | Defaults to `claude-opus-5-5` |
 | `CLAUDE_EFFORT` | Defaults to `low` (shorter thinking, faster replies on a phone line) |

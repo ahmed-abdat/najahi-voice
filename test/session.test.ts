@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
 import {CallSession, type Brain} from '../src/session.ts';
 import {DemoSource} from '../src/najahi/source.ts';
 import {Orientation} from '../src/najahi/orientation.ts';
@@ -45,16 +46,35 @@ test('lookup_result: not found, invalid input, and the per-call limit', async ()
   assert.equal((await runTool('lookup_result', {candidate_number: '34567'}, c)).error, 'lookup_limit');
 });
 
-test('find_programs: only same-série programmes, with a caution', async () => {
+test('find_programs: real MESRS data, same série only, with a caution', async () => {
   const c = ctx('fr');
   assert.equal((await runTool('find_programs', {}, c)).error, 'no_result');
-  await runTool('lookup_result', {candidate_number: '12345'}, c); // SN, 15.42
+  await runTool('lookup_result', {candidate_number: '12345'}, c); // Bac SN, 15.42
   const out = await runTool('find_programs', {}, c);
-  const programs = out.programs as {programme: string; status: string}[];
-  assert.ok(programs.length > 0);
-  assert.ok(programs.some((p) => p.programme === 'Médecine' && p.status === 'within_reach'));
-  assert.ok(!programs.some((p) => p.programme === 'Droit')); // Droit only has LM/LO references
+  const programs = out.programs as {programme: string; status: string; lastAdmittedAverage: number; country: string}[];
+  assert.ok(programs.length > 0 && programs.length <= 6);
+  for (const p of programs) assert.ok(p.lastAdmittedAverage <= 15.42 + 1);
+  assert.ok(programs.some((p) => p.status === 'within_reach'));
   assert.match(String(out.caution), /not a promise/);
+});
+
+test('find_programs: nothing for a candidate who has not passed yet', async () => {
+  const c = ctx('fr');
+  await runTool('lookup_result', {candidate_number: '23456'}, c); // sessionnaire
+  assert.equal((await runTool('find_programs', {}, c)).error, 'not_admitted');
+});
+
+test('orientation: never matches a programme without a reference for the same série', async () => {
+  const o = new Orientation();
+  const snap = JSON.parse(await readFile(new URL('../data/orientation/mesrs-2025.json', import.meta.url), 'utf8'));
+  const laCodes = new Set(snap.references.filter((r: any) => r.bacType === 'LA').map((r: any) => r.programCode));
+  const names = new Set(
+    snap.catalogue.filter((p: any) => laCodes.has(p.code)).map((p: any) => p.formation.fr + '|' + p.institution.fr),
+  );
+  const matches = await o.match('LA', 20, 'fr', 50);
+  assert.ok(matches.length > 0);
+  for (const m of matches) assert.ok(names.has(m.programme + '|' + m.institution));
+  assert.deepEqual(await o.match('XX', 20, 'fr'), []);
 });
 
 test('call: keypad digits then # reach the agent, and its words stream to the relay', async () => {

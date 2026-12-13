@@ -1,0 +1,4496 @@
+{
+  "schemaVersion": 2,
+  "capturedAt": "2026-07-22T21:10:47.099Z",
+  "sourceAcademicYear": null,
+  "sources": {
+    "catalogueUrl": "https://etudiants-mesrs.app/api/degreeprogram/first-cycle-programs/",
+    "statsUrl": "https://etudiants-mesrs.app/api/affectations/stats/lic/2025/",
+    "publicStatsUrl": "https://etudiants-mesrs.app/affectations-stats",
+    "statsEndpointYear": 2025
+  },
+  "checksums": {
+    "catalogue": "fc41465e691b6dac6b383b4d9a5b2306caa12288f5150975e26956dbe0689af5",
+    "references": "4fcd9dfbff46ad11370b7ec2611e4345bcc64e9538f0e95cc05a4fb517b5be42",
+    "snapshot": "e24d710a70a3e5679235d1affdf927bf3c46505190dd5135ba3d2d7002d0d39e"
+  },
+  "catalogue": [
+    {
+      "code": "ENS-AR",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "العربية",
+        "fr": "Arabe"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-CPGE",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الفصل التحضيري التطبيقي لمركز التبريز",
+        "fr": "CPGE d'application du Centre d'Agrégation"
+      },
+      "country": "MR",
+      "level": "P1"
+    },
+    {
+      "code": "ENS-EI",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الدراسات الإسلامية",
+        "fr": "Etudes Islamiques"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-ELE",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الإنكليزية للناطقين بغيرها",
+        "fr": "English Foreign Language (EFL)"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-FLE",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الفرنسية للناطقين بغيرها",
+        "fr": "Français Langue Etrangère (FLE)"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-HG",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "التاريخ والجغرافيا",
+        "fr": "Histoire et Géographie"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-MI",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الرياضيات والحاسب",
+        "fr": "Mathématiques et Informatique"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-PCT",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الفيزياء والكيمياء والتكنولوجيا",
+        "fr": "Physique, Chimie et Technologie"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-PS",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "الفلسفة وعلم الاجتماع",
+        "fr": "Philosophie et Sociologie"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENS-SVT",
+      "institutionCode": "ENS",
+      "institution": {
+        "ar": "المدرسة العليا للتعليم",
+        "fr": "École Normale Supérieure"
+      },
+      "formation": {
+        "ar": "علوم الحياة والأرض",
+        "fr": "Sciences de la Vie et de la Terre"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ENSSS-BIO",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "البيولوجيا الطبية",
+        "fr": "Biologie médicale"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "ENSSS-IMR",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "التصوير الطبي والأشعة",
+        "fr": "Imagerie médicale et radiologie"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "ENSSS-KINE",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "العلاج الطبيعي",
+        "fr": "Kinésithérapie"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "ENSSS-ORTH",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "تقويم النطق",
+        "fr": "Orthophonie"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "ENSSS-REA",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "التخدير والإنعاش",
+        "fr": "Anesthésie et Réanimation"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "ENSSS-SI",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "علوم التمريض",
+        "fr": "Sciences infirmières"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ENSSS-SM",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "علوم التوليد",
+        "fr": "Sciences maïeutiques"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ENSSS-TC",
+      "institutionCode": "ENSSS",
+      "institution": {
+        "ar": "المدرسة الوطنية العليا لعلوم الصحة",
+        "fr": "École Nationale Supérieure des Sciences de la Santé"
+      },
+      "formation": {
+        "ar": "التدريب الأساسي",
+        "fr": "Tron commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-CPA",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "الأقسام التحضيرية أبو القاسم",
+        "fr": "Classes préparatoires Abulcasis"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-GI",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "الهندسة المعلوماتية",
+        "fr": "Génie informatique"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-GP",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "الهندسة الصيدلانية",
+        "fr": "Génie Pharmaceutique"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-IAR",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "علوم التمريض (التحاليل والأشعة)",
+        "fr": "Sciences infirmières IAR"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-MV",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "الطب البيطري",
+        "fr": "Médecine vétérinaire"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-PH",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "الصيدلة",
+        "fr": "Pharmacie"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-SII",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "علوم التمريض – التصوير الطبي",
+        "fr": "Sciences infirmières Imagerie"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FCZR-TS",
+      "institutionCode": "FCZR",
+      "institution": {
+        "ar": "مؤسسة الشيخ زايد بن سلطان بالرباط",
+        "fr": "Fondation Cheikh Zaïd Ben Sultan à Rabat"
+      },
+      "formation": {
+        "ar": "تكنولوجيا الصحة",
+        "fr": "Technologie de la Santé"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "FMPOS-MED",
+      "institutionCode": "FMPOS",
+      "institution": {
+        "ar": "كلية الطب والصيدلة وطب الأسنان",
+        "fr": "Faculté de Médecine, de Pharmacie et d'OdontoStomatologie"
+      },
+      "formation": {
+        "ar": "الطب",
+        "fr": "Médecine"
+      },
+      "country": "MR",
+      "level": null
+    },
+    {
+      "code": "FMPOS-MEDD",
+      "institutionCode": "FMPOS",
+      "institution": {
+        "ar": "كلية الطب والصيدلة وطب الأسنان",
+        "fr": "Faculté de Médecine, de Pharmacie et d'OdontoStomatologie"
+      },
+      "formation": {
+        "ar": "طب الأسنان",
+        "fr": "Médecine dentaire"
+      },
+      "country": "MR",
+      "level": null
+    },
+    {
+      "code": "FMPOS-PHC",
+      "institutionCode": "FMPOS",
+      "institution": {
+        "ar": "كلية الطب والصيدلة وطب الأسنان",
+        "fr": "Faculté de Médecine, de Pharmacie et d'OdontoStomatologie"
+      },
+      "formation": {
+        "ar": "الصيدلة",
+        "fr": "Pharmacie"
+      },
+      "country": "MR",
+      "level": null
+    },
+    {
+      "code": "GMC-AR",
+      "institutionCode": "GMC",
+      "institution": {
+        "ar": "المحضرة الكبرى الشنقيطية",
+        "fr": "Grande Mahdara Chinguitiya"
+      },
+      "formation": {
+        "ar": "اللغة العربية",
+        "fr": "Arabe"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "GMC-EI",
+      "institutionCode": "GMC",
+      "institution": {
+        "ar": "المحضرة الكبرى الشنقيطية",
+        "fr": "Grande Mahdara Chinguitiya"
+      },
+      "formation": {
+        "ar": "الدراسات الإسلامية",
+        "fr": "Etude Islamique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "GMC-TC",
+      "institutionCode": "GMC",
+      "institution": {
+        "ar": "المحضرة الكبرى الشنقيطية",
+        "fr": "Grande Mahdara Chinguitiya"
+      },
+      "formation": {
+        "ar": "جذع مشترك",
+        "fr": "Tronc commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "GMC-TI",
+      "institutionCode": "GMC",
+      "institution": {
+        "ar": "المحضرة الكبرى الشنقيطية",
+        "fr": "Grande Mahdara Chinguitiya"
+      },
+      "formation": {
+        "ar": "أصول الدين",
+        "fr": "Fondements de la théologie islamique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "IPGEI-MPSI",
+      "institutionCode": "IPGEI",
+      "institution": {
+        "ar": "مجمع بوليتكنيك / المعهد التحضيري لكبرايات مدارس المهندسين",
+        "fr": "Groupe Polytechnique / Institut Préparatoire aux Grandes Écoles d’Ingénieurs"
+      },
+      "formation": {
+        "ar": "الأقسام التحضيرية للمدارس الكبرى الرياضيات، الفيزياء، وعلوم المهندس",
+        "fr": "CPGE : Maths, Physique, Sciences de l'Ingénieur"
+      },
+      "country": "MR",
+      "level": "P1"
+    },
+    {
+      "code": "ISA-EN",
+      "institutionCode": "ISA",
+      "institution": {
+        "ar": "المعهد العالي للإنجليزية",
+        "fr": "Institut Supérieur d’Anglais"
+      },
+      "formation": {
+        "ar": "الإنجليزية",
+        "fr": "Anglais"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISA-ICS",
+      "institutionCode": "ISA",
+      "institution": {
+        "ar": "المعهد العالي للإنجليزية",
+        "fr": "Institut Supérieur d’Anglais"
+      },
+      "formation": {
+        "ar": "دراسات الاتصالات الدولية",
+        "fr": "International Communication Studies"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISBT-SHBB",
+      "institutionCode": "ISBT",
+      "institution": {
+        "ar": "جامعة نواذيبو - المعهد العالي للتكنولوجيا الحيوية",
+        "fr": "Université de Nouadhibou - Institut Supérieur de Biotechnologie"
+      },
+      "formation": {
+        "ar": "العلوم البحرية والتكنولوجيا الحيوية الزرقاء",
+        "fr": "Sciences Halieutiques et Biotechnologie Bleue"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISCAE-BA",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "البنوك والتأمين",
+        "fr": "Banques et Assurances"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-DI",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "تطوير تكنولوجيا المعلومات",
+        "fr": "Développement Informatique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-FC",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "المالية والمحاسبة",
+        "fr": "Finance et Comptabilité"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-GRH",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "إدارة الموارد البشرية",
+        "fr": "Gestion des Ressources Humaines"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-IG",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "نظم المعلومات الإدارية",
+        "fr": "Informatique de Gestion"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-RIT",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "شبكات الحاسوب والاتصالات",
+        "fr": "Réseaux Informatiques et Télécommunications"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-SAE",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "الإحصاء التطبيقي في الاقتصاد",
+        "fr": "Statistique Appliquée à l'Economie"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISCAE-TCM",
+      "institutionCode": "ISCAE",
+      "institution": {
+        "ar": "المعهد العالي للمحاسبة وإدارة المؤسسات",
+        "fr": "Institut Supérieur de Comptabilité et d’Administration des Entreprises"
+      },
+      "formation": {
+        "ar": "تقنيات المبيعات والتسويق",
+        "fr": "Techniques Commerciales et Marketing"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISE-GCGP",
+      "institutionCode": "ISE",
+      "institution": {
+        "ar": "مجمع بوليتكنيك / المعهد العالي للطاقة",
+        "fr": "Groupe Polytechnique / Institut Supérieur de l’Énergie"
+      },
+      "formation": {
+        "ar": "الهندسة الكيميائية وهندسة العمليات",
+        "fr": "Génie Chimie et Génie des Procédés"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISE-GEER",
+      "institutionCode": "ISE",
+      "institution": {
+        "ar": "مجمع بوليتكنيك / المعهد العالي للطاقة",
+        "fr": "Groupe Polytechnique / Institut Supérieur de l’Énergie"
+      },
+      "formation": {
+        "ar": "الهندسة الكهربائية والطاقة المتجددة",
+        "fr": "Génie Electrique et Energie Renouvelable"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-EI",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "الاقتصاد الإسلامي",
+        "fr": "Economie islamique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-HC",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "التاريخ و الحضارة",
+        "fr": "Histoire et civilisation"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-JP",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "الفقه و أصوله",
+        "fr": "Jurisprudence et ses principes"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-LLA",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "اللغة العربية وآدابها",
+        "fr": "Langue et littérature arabes"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-MC",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "الإعلام والاتصال",
+        "fr": "Médias et communication"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-SPJ",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "النظم و المهن القضائية",
+        "fr": "Systèmes et professions judiciaires"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISERI-TC",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "جذع مشترك",
+        "fr": "Tronc commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISERI-TI",
+      "institutionCode": "ISERI",
+      "institution": {
+        "ar": "المعهد العالي للدراسات والبحوث الإسلامية",
+        "fr": "Institut Supérieur des Études et Recherches Islamiques"
+      },
+      "formation": {
+        "ar": "أصول الدين",
+        "fr": "Fondements de la religion"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISET-GE",
+      "institutionCode": "ISET",
+      "institution": {
+        "ar": "المعهد العالي للتعليم التكنولوجي بروصو",
+        "fr": "Institut Supérieur de l’Enseignement Technologique de Rosso"
+      },
+      "formation": {
+        "ar": "الهندسة الكهروميكانيكية",
+        "fr": "Génie Électromécanique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISET-GR",
+      "institutionCode": "ISET",
+      "institution": {
+        "ar": "المعهد العالي للتعليم التكنولوجي بروصو",
+        "fr": "Institut Supérieur de l’Enseignement Technologique de Rosso"
+      },
+      "formation": {
+        "ar": "الهندسة الريفية",
+        "fr": "Génie Rural"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISET-PPV",
+      "institutionCode": "ISET",
+      "institution": {
+        "ar": "المعهد العالي للتعليم التكنولوجي بروصو",
+        "fr": "Institut Supérieur de l’Enseignement Technologique de Rosso"
+      },
+      "formation": {
+        "ar": "إنتاج النباتات وحمايتها",
+        "fr": "Production et Protection Végétales"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISET-PSA",
+      "institutionCode": "ISET",
+      "institution": {
+        "ar": "المعهد العالي للتعليم التكنولوجي بروصو",
+        "fr": "Institut Supérieur de l’Enseignement Technologique de Rosso"
+      },
+      "formation": {
+        "ar": "الإنتاج الحيواني والصحة",
+        "fr": "Production et Santé Animales"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISET-STA",
+      "institutionCode": "ISET",
+      "institution": {
+        "ar": "المعهد العالي للتعليم التكنولوجي بروصو",
+        "fr": "Institut Supérieur de l’Enseignement Technologique de Rosso"
+      },
+      "formation": {
+        "ar": "علوم وتكنولوجيا الأغذية",
+        "fr": "Science et Technologie des Aliments"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISET-TC",
+      "institutionCode": "ISET",
+      "institution": {
+        "ar": "المعهد العالي للتعليم التكنولوجي بروصو",
+        "fr": "Institut Supérieur de l’Enseignement Technologique de Rosso"
+      },
+      "formation": {
+        "ar": "جذع مشترك",
+        "fr": "Tronc commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISGC-GC",
+      "institutionCode": "ISGC",
+      "institution": {
+        "ar": "مجمع بوليتكنيك / المعهد العالي للهندسة المدنية",
+        "fr": "Groupe Polytechnique / Institut Supérieur de Génie Civil"
+      },
+      "formation": {
+        "ar": "الهندسة المدنية",
+        "fr": "Génie civil"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISGI-DS",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "علم البيانات",
+        "fr": "Science des données"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "ISGI-FT",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "تمويل التكنولوجيا",
+        "fr": "Finance des Technologies"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISGI-GI",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "الهندسة الصناعية",
+        "fr": "Génie Industriel"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISGI-LT",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "الخدمات اللوجستية والنقل",
+        "fr": "Logistique et Transport"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISGI-MAEF",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "الرياضيات المطبقة على الاقتصاد والمالية",
+        "fr": "Mathématiques Appliquées à l’Economie et à la Finance"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISGI-MGM",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "الإدارة",
+        "fr": "Management"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISGI-RT",
+      "institutionCode": "ISGI",
+      "institution": {
+        "ar": "المعهد العالي للهندسة الصناعية",
+        "fr": "Institut Supérieur de Génie Industriel"
+      },
+      "formation": {
+        "ar": "الشبكات والاتصالات",
+        "fr": "Réseaux & Télécommunications"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISGM-GM",
+      "institutionCode": "ISGM",
+      "institution": {
+        "ar": "مجمع بوليتكنيك / المعهد العالي للهندسة الميكانيكية",
+        "fr": "Groupe Polytechnique / Institut Supérieur du Genie Mecanique"
+      },
+      "formation": {
+        "ar": "الهندسة الميكانيكية",
+        "fr": "Génie Mécanique"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISJS-STAPS",
+      "institutionCode": "ISJS",
+      "institution": {
+        "ar": "المعهد العالي للشباب والرياضة",
+        "fr": "Institut Superieur de la Jeunesse et des Sports"
+      },
+      "formation": {
+        "ar": "علوم وتقنيات الأنشطة البدنية والرياضية",
+        "fr": "Sciences et techniques des activités physiques et sportives"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISJS-STASE",
+      "institutionCode": "ISJS",
+      "institution": {
+        "ar": "المعهد العالي للشباب والرياضة",
+        "fr": "Institut Superieur de la Jeunesse et des Sports"
+      },
+      "formation": {
+        "ar": "علوم وتقنيات الأنشطة السوسيوتربوية",
+        "fr": "Sciences et techniques des activités socio-éducatives"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISPLTI-ARFR",
+      "institutionCode": "ISPLTI",
+      "institution": {
+        "ar": "المعهد العالي المهني للغات والترجمة والترجمة الفورية",
+        "fr": "Institut Supérieur Professionnel de Langues, de Traduction et d’Interprétariat"
+      },
+      "formation": {
+        "ar": "الترجمة العربية/الفرنسية",
+        "fr": "Traduction Arabe/Francais"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISPLTI-ENAR",
+      "institutionCode": "ISPLTI",
+      "institution": {
+        "ar": "المعهد العالي المهني للغات والترجمة والترجمة الفورية",
+        "fr": "Institut Supérieur Professionnel de Langues, de Traduction et d’Interprétariat"
+      },
+      "formation": {
+        "ar": "الترجمة الإنجليزية/العربية",
+        "fr": "Traduction Anglais/Arabe"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISPLTI-ENFR",
+      "institutionCode": "ISPLTI",
+      "institution": {
+        "ar": "المعهد العالي المهني للغات والترجمة والترجمة الفورية",
+        "fr": "Institut Supérieur Professionnel de Langues, de Traduction et d’Interprétariat"
+      },
+      "formation": {
+        "ar": "الترجمة الإنجليزية/الفرنسية",
+        "fr": "Traduction Anglais/Francais"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISS-STAT",
+      "institutionCode": "ISS",
+      "institution": {
+        "ar": "مجمع بوليتكنيك / المعهد العالي للإحصاء",
+        "fr": "Groupe Polytechnique / Institut Supérieur de Statistique"
+      },
+      "formation": {
+        "ar": "الإحصاء",
+        "fr": "Statistique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "ISSM-EMEL",
+      "institutionCode": "ISSM",
+      "institution": {
+        "ar": "المعهد العالي لعلوم البحار",
+        "fr": "Institut Supérieur des Sciences de la Mer"
+      },
+      "formation": {
+        "ar": "البيئة البحرية ودراسات السواحل",
+        "fr": "Environnement Marin et Etudes du Littoral"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISSM-LGP",
+      "institutionCode": "ISSM",
+      "institution": {
+        "ar": "المعهد العالي لعلوم البحار",
+        "fr": "Institut Supérieur des Sciences de la Mer"
+      },
+      "formation": {
+        "ar": "اللوجستيات والإدارة المينائية",
+        "fr": "Logistique et Gestion Portuaire"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "ISSM-SHIP",
+      "institutionCode": "ISSM",
+      "institution": {
+        "ar": "المعهد العالي لعلوم البحار",
+        "fr": "Institut Supérieur des Sciences de la Mer"
+      },
+      "formation": {
+        "ar": "علوم مصايد الأسماك وصناعات الصيد",
+        "fr": "Sciences Halieutiques et Industries de la pêche"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "NBS-SB",
+      "institutionCode": "NBS",
+      "institution": {
+        "ar": "مدرسة نواكشوط للأعمال",
+        "fr": "Nouakchott Business School"
+      },
+      "formation": {
+        "ar": "علوم في إدارة الأعمال",
+        "fr": "Bachelor en Sciences de la Gestion"
+      },
+      "country": "MR",
+      "level": "B1"
+    },
+    {
+      "code": "SUPNUM-DSI",
+      "institutionCode": "SUPNUM",
+      "institution": {
+        "ar": "المعهد العالي للرقمنة",
+        "fr": "Institut Supérieur du Numérique"
+      },
+      "formation": {
+        "ar": "تطوير نظم المعلومات",
+        "fr": "Développement des systèmes d'information"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "SUPNUM-DWM",
+      "institutionCode": "SUPNUM",
+      "institution": {
+        "ar": "المعهد العالي للرقمنة",
+        "fr": "Institut Supérieur du Numérique"
+      },
+      "formation": {
+        "ar": "تطوير الويب و الملتيميديا",
+        "fr": "Développement Web et Multimédia"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "SUPNUM-IDS",
+      "institutionCode": "SUPNUM",
+      "institution": {
+        "ar": "المعهد العالي للرقمنة",
+        "fr": "Institut Supérieur du Numérique"
+      },
+      "formation": {
+        "ar": "هندسة البيانات والإحصاء",
+        "fr": "Ingénierie des données et statistiques"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "SUPNUM-ISCA",
+      "institutionCode": "SUPNUM",
+      "institution": {
+        "ar": "المعهد العالي للرقمنة",
+        "fr": "Institut Supérieur du Numérique"
+      },
+      "formation": {
+        "ar": "هندسة الأنظمة المتصلة والذاتية",
+        "fr": "Ingénierie des systèmes connectés et autonomes"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "SUPNUM-RSS",
+      "institutionCode": "SUPNUM",
+      "institution": {
+        "ar": "المعهد العالي للرقمنة",
+        "fr": "Institut Supérieur du Numérique"
+      },
+      "formation": {
+        "ar": "الشبكات والأنظمة والأمن",
+        "fr": "Réseaux, systèmes et sécurité"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNDBFDEG-DAMP",
+      "institutionCode": "UNDBFDEG",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية الحقوق والاقتصاد والتسيير",
+        "fr": "Université de Nouadhibou - Faculté de Droit, d’Économie et de Gestion"
+      },
+      "formation": {
+        "ar": "قانون الأنشطة البحرية والمينائية",
+        "fr": "Droit des Activités Maritimes et Portuaires"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFDEG-DMH",
+      "institutionCode": "UNDBFDEG",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية الحقوق والاقتصاد والتسيير",
+        "fr": "Université de Nouadhibou - Faculté de Droit, d’Économie et de Gestion"
+      },
+      "formation": {
+        "ar": "قانون المناجم والمحروقات",
+        "fr": "Droit des Mines et des Hydrocarbures"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFDEG-GAPM",
+      "institutionCode": "UNDBFDEG",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية الحقوق والاقتصاد والتسيير",
+        "fr": "Université de Nouadhibou - Faculté de Droit, d’Économie et de Gestion"
+      },
+      "formation": {
+        "ar": "تدبير الأنشطة المينائية والبحرية",
+        "fr": "Gestion des Activités Portuaires et Maritimes"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFDEG-GREL",
+      "institutionCode": "UNDBFDEG",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية الحقوق والاقتصاد والتسيير",
+        "fr": "Université de Nouadhibou - Faculté de Droit, d’Économie et de Gestion"
+      },
+      "formation": {
+        "ar": "تدبير المخاطر البيئية والساحلية",
+        "fr": "Gestion des Risques Environnementaux et du Littoral"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFSHS-MMP",
+      "institutionCode": "UNDBFSHS",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم الإنسانية والاجتماعية",
+        "fr": "Université de Nouadhibou - Faculté des Sciences Humaines et Sociales"
+      },
+      "formation": {
+        "ar": "الهجرة وحركات السكان",
+        "fr": "Migrations et Mouvements des Populations"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFST-DSI",
+      "institutionCode": "UNDBFST",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم والتقنيات",
+        "fr": "Université de Nouadhibou - Faculté des Sciences et Technologie"
+      },
+      "formation": {
+        "ar": "تطوير نظم المعلومات",
+        "fr": "Développement des Systèmes d'Information"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFST-GEER",
+      "institutionCode": "UNDBFST",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم والتقنيات",
+        "fr": "Université de Nouadhibou - Faculté des Sciences et Technologie"
+      },
+      "formation": {
+        "ar": "الهندسة الطاقية والطاقات المتجددة",
+        "fr": "Génie Energétique et Energies Renouvelables"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFST-GEM",
+      "institutionCode": "UNDBFST",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم والتقنيات",
+        "fr": "Université de Nouadhibou - Faculté des Sciences et Technologie"
+      },
+      "formation": {
+        "ar": "الجيولوجيا والمناجم",
+        "fr": "Géologie et Mines"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFST-GPD",
+      "institutionCode": "UNDBFST",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم والتقنيات",
+        "fr": "Université de Nouadhibou - Faculté des Sciences et Technologie"
+      },
+      "formation": {
+        "ar": "هندسة عمليات التحلية",
+        "fr": "Génie des Procédés de Dessalement"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFST-IA",
+      "institutionCode": "UNDBFST",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم والتقنيات",
+        "fr": "Université de Nouadhibou - Faculté des Sciences et Technologie"
+      },
+      "formation": {
+        "ar": "الذكاء الاصطناعي",
+        "fr": "Intelligence Artificielle"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDBFST-SDS",
+      "institutionCode": "UNDBFST",
+      "institution": {
+        "ar": "جامعة نواذيبو - كلية العلوم والتقنيات",
+        "fr": "Université de Nouadhibou - Faculté des Sciences et Technologie"
+      },
+      "formation": {
+        "ar": "الإحصاء وعلوم البيانات",
+        "fr": "Statistiques et Data Science"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNDZ-MD",
+      "institutionCode": "UNDZ",
+      "institution": {
+        "ar": "جامعات الجزائر",
+        "fr": "Universités d'Algérie"
+      },
+      "formation": {
+        "ar": "طب الأسنان",
+        "fr": "Médecine dentaire"
+      },
+      "country": "DZ",
+      "level": "L1"
+    },
+    {
+      "code": "UNDZ-MG",
+      "institutionCode": "UNDZ",
+      "institution": {
+        "ar": "جامعات الجزائر",
+        "fr": "Universités d'Algérie"
+      },
+      "formation": {
+        "ar": "الطب العام",
+        "fr": "Médecine Générale"
+      },
+      "country": "DZ",
+      "level": "L1"
+    },
+    {
+      "code": "UNDZ-PH",
+      "institutionCode": "UNDZ",
+      "institution": {
+        "ar": "جامعات الجزائر",
+        "fr": "Universités d'Algérie"
+      },
+      "formation": {
+        "ar": "الصيدلة",
+        "fr": "Pharmacie"
+      },
+      "country": "DZ",
+      "level": "L1"
+    },
+    {
+      "code": "UNEG-FSALMEC",
+      "institutionCode": "UNEG",
+      "institution": {
+        "ar": "جامعات مصر",
+        "fr": "Universités d'Égypte"
+      },
+      "formation": {
+        "ar": "كليات العلوم والآداب واللغات والإعلام والاقتصاد والتجارة والأعمال والزراعة والعلوم السياسية والقانون",
+        "fr": "Facultés des sciences, des arts, des langues, des médias, de l'économie, du commerce, des affaires, de l'agriculture, des sciences politiques et du droit"
+      },
+      "country": "EG",
+      "level": "L1"
+    },
+    {
+      "code": "UNFEG-EG",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "ليسانس الاقتصاد والتسيير",
+        "fr": "Licence Économie - Gestion"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFEG-EGFC",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الاقتصاد - الإدارة/التمويل والمحاسبة",
+        "fr": "Economie-Gestion/Finance et Comptabilité"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFEG-EGGE",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الاقتصاد - الإدارة / إدارة الأعمال",
+        "fr": "Economie-Gestion/Gestion des Entreprises"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFEG-EPGAP",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الاقتصاد - الإدارة العامة/الإدارة العامة",
+        "fr": "Economie - Publique/Gestion de l'administration Publique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFEG-EPTGPP",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الاقتصاد - القطاع العام / تقنيات إدارة المشاريع العامة",
+        "fr": "Economie - Publique / Technique de gestion de projets Publics"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFEG-GBA",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الإدارة: البنوك والتأمين",
+        "fr": "Gestion: Banques et Assurances"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFEG-GFC",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الإدارة: المالية والمحاسبة",
+        "fr": "Gestion: Finance et Comptabilité"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFEG-GRH",
+      "institutionCode": "UNFEG",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الاقتصاد والتسيير",
+        "fr": "Université de Nouakchott - Faculté d'économie et de gestion"
+      },
+      "formation": {
+        "ar": "الإدارة: إدارة الموارد البشرية",
+        "fr": "Gestion: Gestion des Ressources Humaines"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-CN",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الصينية",
+        "fr": "Chinois"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-DL",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "التنمية المحلية",
+        "fr": "Développement Local"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-EAR",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الدراسات العربية",
+        "fr": "Etudes arabes"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-EDD",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "البيئة والتنمية المستدامة",
+        "fr": "Environnement et développement durable"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-EN",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الدراسات الإنجليزية",
+        "fr": "Etudes anglaises"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-ES",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الأسبانية",
+        "fr": "Espagnole"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-FR",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الدراسات الفرنسية",
+        "fr": "Etudes françaises"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-GEO",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الجغرافيا",
+        "fr": "Géographie"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-HST",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "التاريخ والحضارة",
+        "fr": "Histoire et civilisation"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-LNL",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "اللغات الوطنية واللغويات",
+        "fr": "Langues Nationales et Linguistique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-PH",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "فلسفة",
+        "fr": "Philosophie"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-SOC",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "علم الإجتماع",
+        "fr": "Sociologie"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-SS",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الخدمة الإجتماعية",
+        "fr": "Service social"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFLSH-TR",
+      "institutionCode": "UNFLSH",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية الآداب والعلوم الإنسانية",
+        "fr": "Université de Nouakchott - Faculté des Lettres et des Sciences Humaines"
+      },
+      "formation": {
+        "ar": "التركية",
+        "fr": "Turc"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFSJP-DA",
+      "institutionCode": "UNFSJP",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم القانونية والسياسية",
+        "fr": "Université de Nouakchott - Faculté des Sciences Juridiques et Politiques"
+      },
+      "formation": {
+        "ar": "القانون (باللغة العربية)",
+        "fr": "Droit (en arabe)"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFSJP-DF",
+      "institutionCode": "UNFSJP",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم القانونية والسياسية",
+        "fr": "Université de Nouakchott - Faculté des Sciences Juridiques et Politiques"
+      },
+      "formation": {
+        "ar": "القانون (باللغة الفرنسية)",
+        "fr": "Droit (en français)"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFSJP-DPAAP",
+      "institutionCode": "UNFSJP",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم القانونية والسياسية",
+        "fr": "Université de Nouakchott - Faculté des Sciences Juridiques et Politiques"
+      },
+      "formation": {
+        "ar": "قانون عام عربي/ الادارة العامة",
+        "fr": "Droit public arabe/Administration publique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFSJP-DPADAS",
+      "institutionCode": "UNFSJP",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم القانونية والسياسية",
+        "fr": "Université de Nouakchott - Faculté des Sciences Juridiques et Politiques"
+      },
+      "formation": {
+        "ar": "قانون خاص عربي/ قانون الاعمال و المؤسسا ت",
+        "fr": "Droit privé arabe / Droit des affaires et des sociétés"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFSJP-DPAPJ",
+      "institutionCode": "UNFSJP",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم القانونية والسياسية",
+        "fr": "Université de Nouakchott - Faculté des Sciences Juridiques et Politiques"
+      },
+      "formation": {
+        "ar": "قانون خاص عربي/ مهن قضائية وقانونية",
+        "fr": "Droit privé arabe/Professions judiciaires et juridiques"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFSJP-DPASP",
+      "institutionCode": "UNFSJP",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم القانونية والسياسية",
+        "fr": "Université de Nouakchott - Faculté des Sciences Juridiques et Politiques"
+      },
+      "formation": {
+        "ar": "قانون عام عربي/ العلوم السياسية",
+        "fr": "Droit public arabe/sciences politiques"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-ABC",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "التحاليل البيولوجية والكيميائية",
+        "fr": "Analyses Biologiques et Chimiques"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-BMP",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "علم الأحياء (علم الأحياء الجزيئي وعلم وظائف الأعضاء)",
+        "fr": "Biologie (Biologie Moléculaire et Physiologie)"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-BOE",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "علم الأحياء (علم الأحياء للكائنات الحية والنظم البيئية)",
+        "fr": "Biologie (Biologie des Organismes et des Ecosystèmes)"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-CHM",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "كيمياء",
+        "fr": "Chimie"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-DAII",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "تطوير وإدارة الشبكات الداخلية والإنترنت",
+        "fr": "Developpement, Administration d'Intranet et Internet"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-EEA",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الإلكترونيات - التقنيات الكهربائية - الأتمتة",
+        "fr": "Electronique - Electrotechnique - Automatique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-GAGM",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الجيولوجيا التطبيقية (جيولوجيا التعدين)",
+        "fr": "Géologie Appliquée (Géologie Minière)"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-GFGS",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الجيولوجيا الأساسية (علوم الأرض)",
+        "fr": "Géologie fondamentale (Géosciences)"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-IPG",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "هندسة النفط والغاز",
+        "fr": "Ingénierie Pétrole et GAZ"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-L1BG",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس البيولوجيا والجيولوجيا",
+        "fr": "Licence Biologie - Géologie"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFST-L1MPI",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس الرياضيات-الفيزياء-المعلوماتية",
+        "fr": "Licence Mathématiques - Physique - Informatique"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFST-L1PC",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس الفيزياء والكيمياء",
+        "fr": "Licence Physique - Chimie"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFST-L2B",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس البيولوجيا",
+        "fr": "Licence Biologie"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "UNFST-L2G",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس الجيولوجيا",
+        "fr": "Licence Géologie"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "UNFST-L2INFO",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس المعلوماتية",
+        "fr": "Licence Informatique"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "UNFST-L2MAI",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "ليسانس الرياضيات - التطبيقات - المعلوماتية",
+        "fr": "Licence Mathématiques - Applications - Informatique"
+      },
+      "country": "MR",
+      "level": "L2"
+    },
+    {
+      "code": "UNFST-MA",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الرياضيات - التطبيقات",
+        "fr": "Mathématiques - Applications"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-MI",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الرياضيات - علوم الحاسوب",
+        "fr": "Mathématiques - Informatique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-MIAGE",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "أساليب الحاسوب المطبقة في إدارة الأعمال",
+        "fr": "Méthodes Informatiques Appliquées à la Gestion des Entreprises"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-PEPE",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "إنتاج مياه الشرب والبيئة",
+        "fr": "Production d'Eau Potable et Environnement"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-PF",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الفيزياء الأساسية",
+        "fr": "Physique Fondamentale"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-RSC",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "الشبكات والأنظمة الاتصالية",
+        "fr": "Réseaux et Systèmes Communicants"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFST-SP",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "العلوم الفيزيائية",
+        "fr": "Sciences Physiques"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-STANS",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "علوم وتكنولوجيا الأغذية (التغذية والصحة)",
+        "fr": "Sciences et Technologie des Aliments (Nutrition et Santé)"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-TASSMQ",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "علوم وتكنولوجيا الأغذية (تكنولوجيات الأغذية المحددة وأنظمة إدارة الجودة)",
+        "fr": "Sciences et Technologie des Aliments (Technologies Alimentaires Spécifiques et Systèmes Management de la Qualité)"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNFST-TPGM",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "تقنيات الاستكشاف الجيولوجي والمناجم",
+        "fr": "Techniques de Prospection Géologique et Minière"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "UNFST-TSER",
+      "institutionCode": "UNFST",
+      "institution": {
+        "ar": "جامعة نواكشوط - كلية العلوم والتقنيات",
+        "fr": "Université de Nouakchott - Faculté des Sciences et Techniques"
+      },
+      "formation": {
+        "ar": "تقنيات أنظمة الطاقة المتجددة",
+        "fr": "Technologies des Systèmes des Energies Renouvelables"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "UNMA-ARC",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "الهندسة المعمارية",
+        "fr": "Architecture"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNMA-CPGE",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "الفصول التحضيرية لكبريات مدارس المهندسين",
+        "fr": "Classes Préparatoires aux Grandes Ecoles d’Ingénieurs"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNMA-IST",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "الهندسة وعلوم التكنولوجيا",
+        "fr": "Ingénierie et Sciences Technologiques"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNMA-MG",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "الطب العام",
+        "fr": "Médecine Générale"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNMA-PH",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "الصيدلة",
+        "fr": "Pharmacie"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNMA-SAV",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "علوم الزراعة والبيطرة",
+        "fr": "Sciences Agronomiques et Vétérinaires"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNMA-SCG",
+      "institutionCode": "UNMA",
+      "institution": {
+        "ar": "جامعات المغرب",
+        "fr": "Universités du Maroc"
+      },
+      "formation": {
+        "ar": "التجارة والتسيير",
+        "fr": "Sciences Commerciales et de Gestion"
+      },
+      "country": "MA",
+      "level": "L1"
+    },
+    {
+      "code": "UNSN-LO",
+      "institutionCode": "UNSN",
+      "institution": {
+        "ar": "جامعات السنغال",
+        "fr": "Universités du Sénégal"
+      },
+      "formation": {
+        "ar": "كليات العلوم والآداب واللغات والإعلام والاقتصاد والتجارة والأعمال والزراعة والعلوم السياسية والقانون",
+        "fr": "Facultés des sciences, des lettres, des langues, de la communication, de l'économie, du commerce, de la gestion, de l'agriculture, des sciences politiques et du droit."
+      },
+      "country": "SN",
+      "level": "L1"
+    },
+    {
+      "code": "UNSN-MD",
+      "institutionCode": "UNSN",
+      "institution": {
+        "ar": "جامعات السنغال",
+        "fr": "Universités du Sénégal"
+      },
+      "formation": {
+        "ar": "طب الأسنان",
+        "fr": "Médecine dentaire"
+      },
+      "country": "SN",
+      "level": "L1"
+    },
+    {
+      "code": "UNSN-MG",
+      "institutionCode": "UNSN",
+      "institution": {
+        "ar": "جامعات السنغال",
+        "fr": "Universités du Sénégal"
+      },
+      "formation": {
+        "ar": "الطب العام",
+        "fr": "Médecine Générale"
+      },
+      "country": "SN",
+      "level": "L1"
+    },
+    {
+      "code": "UNSN-PH",
+      "institutionCode": "UNSN",
+      "institution": {
+        "ar": "جامعات السنغال",
+        "fr": "Universités du Sénégal"
+      },
+      "formation": {
+        "ar": "الصيدلة",
+        "fr": "Pharmacie"
+      },
+      "country": "SN",
+      "level": "L1"
+    },
+    {
+      "code": "UNTN-CPGE",
+      "institutionCode": "UNTN",
+      "institution": {
+        "ar": "جامعات تونس",
+        "fr": "Universités de Tunisie"
+      },
+      "formation": {
+        "ar": "الفصول التحضيرية لكبريات مدارس المهندسين",
+        "fr": "Classes Préparatoires aux Grandes Ecoles d’Ingénieurs"
+      },
+      "country": "TN",
+      "level": "L1"
+    },
+    {
+      "code": "UNTN-LO",
+      "institutionCode": "UNTN",
+      "institution": {
+        "ar": "جامعات تونس",
+        "fr": "Universités de Tunisie"
+      },
+      "formation": {
+        "ar": "الإجازة في الجامعات التونسية",
+        "fr": "License dans les universités tunisiennes"
+      },
+      "country": "TN",
+      "level": "L1"
+    },
+    {
+      "code": "UNTN-MD",
+      "institutionCode": "UNTN",
+      "institution": {
+        "ar": "جامعات تونس",
+        "fr": "Universités de Tunisie"
+      },
+      "formation": {
+        "ar": "طب الأسنان",
+        "fr": "Médecine dentaire"
+      },
+      "country": "TN",
+      "level": "L1"
+    },
+    {
+      "code": "UNTN-MG",
+      "institutionCode": "UNTN",
+      "institution": {
+        "ar": "جامعات تونس",
+        "fr": "Universités de Tunisie"
+      },
+      "formation": {
+        "ar": "الطب العام",
+        "fr": "Médecine Générale"
+      },
+      "country": "TN",
+      "level": "L1"
+    },
+    {
+      "code": "UNTN-PH",
+      "institutionCode": "UNTN",
+      "institution": {
+        "ar": "جامعات تونس",
+        "fr": "Universités de Tunisie"
+      },
+      "formation": {
+        "ar": "الطب العام",
+        "fr": "Pharmacie"
+      },
+      "country": "TN",
+      "level": "L1"
+    },
+    {
+      "code": "USIAFA-EP",
+      "institutionCode": "USIAFA",
+      "institution": {
+        "ar": "كلية اللغة العربية والعلوم الإنسانية",
+        "fr": "Faculté de Langue Arabe et Sciences Humaines"
+      },
+      "formation": {
+        "ar": "التربية وعلم النفـس",
+        "fr": "Éducation et psychologie"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFA-HC",
+      "institutionCode": "USIAFA",
+      "institution": {
+        "ar": "كلية اللغة العربية والعلوم الإنسانية",
+        "fr": "Faculté de Langue Arabe et Sciences Humaines"
+      },
+      "formation": {
+        "ar": "التاريـــــخ والحضـــــارة",
+        "fr": "Histoire et civilisation"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFA-LLA",
+      "institutionCode": "USIAFA",
+      "institution": {
+        "ar": "كلية اللغة العربية والعلوم الإنسانية",
+        "fr": "Faculté de Langue Arabe et Sciences Humaines"
+      },
+      "formation": {
+        "ar": "اللغـــــة العربيـــــة وآدابــــها",
+        "fr": "Langue et littérature arabes"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFA-MC",
+      "institutionCode": "USIAFA",
+      "institution": {
+        "ar": "كلية اللغة العربية والعلوم الإنسانية",
+        "fr": "Faculté de Langue Arabe et Sciences Humaines"
+      },
+      "formation": {
+        "ar": "الإعلام والاتصـال",
+        "fr": "Médias et communication"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFA-TC",
+      "institutionCode": "USIAFA",
+      "institution": {
+        "ar": "كلية اللغة العربية والعلوم الإنسانية",
+        "fr": "Faculté de Langue Arabe et Sciences Humaines"
+      },
+      "formation": {
+        "ar": "جذع مشترك",
+        "fr": "Tronc commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "USIAFC-DP",
+      "institutionCode": "USIAFC",
+      "institution": {
+        "ar": "كلية الشريعة",
+        "fr": "Faculté de la Charia"
+      },
+      "formation": {
+        "ar": "القانـــــون الخـــــاص",
+        "fr": "Droit privé"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFC-EI",
+      "institutionCode": "USIAFC",
+      "institution": {
+        "ar": "كلية الشريعة",
+        "fr": "Faculté de la Charia"
+      },
+      "formation": {
+        "ar": "الاقتصــــــــــاد الإســـلامـــــــــــي",
+        "fr": "Economie islamique"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFC-JP",
+      "institutionCode": "USIAFC",
+      "institution": {
+        "ar": "كلية الشريعة",
+        "fr": "Faculté de la Charia"
+      },
+      "formation": {
+        "ar": "الفقـــــــــه والأصــــــــــول",
+        "fr": "Jurisprudence et principes"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFC-TC",
+      "institutionCode": "USIAFC",
+      "institution": {
+        "ar": "كلية الشريعة",
+        "fr": "Faculté de la Charia"
+      },
+      "formation": {
+        "ar": "جذع مشترك",
+        "fr": "Tronc commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "USIAFO-CS",
+      "institutionCode": "USIAFO",
+      "institution": {
+        "ar": "كلية أصول الدين",
+        "fr": "Faculté Oussoul ad‑Dine (Fondements de la Religion)"
+      },
+      "formation": {
+        "ar": "القــــرآن وعلومـــه",
+        "fr": "Le Coran et ses sciences"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFO-CSSS",
+      "institutionCode": "USIAFO",
+      "institution": {
+        "ar": "كلية أصول الدين",
+        "fr": "Faculté Oussoul ad‑Dine (Fondements de la Religion)"
+      },
+      "formation": {
+        "ar": "قسم القرآن الكريم والسنة",
+        "fr": "Coran et la Sunna"
+      },
+      "country": "MR",
+      "level": "L1"
+    },
+    {
+      "code": "USIAFO-DPI",
+      "institutionCode": "USIAFO",
+      "institution": {
+        "ar": "كلية أصول الدين",
+        "fr": "Faculté Oussoul ad‑Dine (Fondements de la Religion)"
+      },
+      "formation": {
+        "ar": "العقيــدة والفكــر الإسلامــي",
+        "fr": "doctrine et pensée islamiques"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFO-DPPC",
+      "institutionCode": "USIAFO",
+      "institution": {
+        "ar": "كلية أصول الدين",
+        "fr": "Faculté Oussoul ad‑Dine (Fondements de la Religion)"
+      },
+      "formation": {
+        "ar": "القانون العام والسياسة الشرعية",
+        "fr": "Droit public et politique de la charia"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFO-SS",
+      "institutionCode": "USIAFO",
+      "institution": {
+        "ar": "كلية أصول الدين",
+        "fr": "Faculté Oussoul ad‑Dine (Fondements de la Religion)"
+      },
+      "formation": {
+        "ar": "السنــــة وعلومـــها",
+        "fr": "La Sunna et ses sciences"
+      },
+      "country": "MR",
+      "level": "L3"
+    },
+    {
+      "code": "USIAFO-TC",
+      "institutionCode": "USIAFO",
+      "institution": {
+        "ar": "كلية أصول الدين",
+        "fr": "Faculté Oussoul ad‑Dine (Fondements de la Religion)"
+      },
+      "formation": {
+        "ar": "جذع مشترك",
+        "fr": "Tronc commun"
+      },
+      "country": "MR",
+      "level": "L1"
+    }
+  ],
+  "references": [
+    {
+      "programCode": "ENS-AR",
+      "bacType": "LM",
+      "totalOrientations": 26,
+      "lastRank": 160,
+      "lastAverage": 11.57,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-AR",
+      "bacType": "LO",
+      "totalOrientations": 9,
+      "lastRank": 60,
+      "lastAverage": 14.3,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-CPGE",
+      "bacType": "M",
+      "totalOrientations": 27,
+      "lastRank": 616,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-EI",
+      "bacType": "LM",
+      "totalOrientations": 17,
+      "lastRank": 319,
+      "lastAverage": 10.57,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-EI",
+      "bacType": "LO",
+      "totalOrientations": 18,
+      "lastRank": 86,
+      "lastAverage": 13.88,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-ELE",
+      "bacType": "LM",
+      "totalOrientations": 29,
+      "lastRank": 296,
+      "lastAverage": 10.67,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-ELE",
+      "bacType": "LO",
+      "totalOrientations": 5,
+      "lastRank": 152,
+      "lastAverage": 13.35,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-FLE",
+      "bacType": "LM",
+      "totalOrientations": 17,
+      "lastRank": 710,
+      "lastAverage": 10.01,
+      "isFull": false
+    },
+    {
+      "programCode": "ENS-FLE",
+      "bacType": "LO",
+      "totalOrientations": 8,
+      "lastRank": 177,
+      "lastAverage": 13.2,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-HG",
+      "bacType": "LM",
+      "totalOrientations": 16,
+      "lastRank": 269,
+      "lastAverage": 10.83,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-HG",
+      "bacType": "LO",
+      "totalOrientations": 6,
+      "lastRank": 154,
+      "lastAverage": 13.35,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-HG",
+      "bacType": "SN",
+      "totalOrientations": 8,
+      "lastRank": 1607,
+      "lastAverage": 11.46,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-MI",
+      "bacType": "M",
+      "totalOrientations": 24,
+      "lastRank": 759,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ENS-PCT",
+      "bacType": "M",
+      "totalOrientations": 7,
+      "lastRank": 728,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ENS-PCT",
+      "bacType": "SN",
+      "totalOrientations": 12,
+      "lastRank": 976,
+      "lastAverage": 12.46,
+      "isFull": false
+    },
+    {
+      "programCode": "ENS-PS",
+      "bacType": "LM",
+      "totalOrientations": 23,
+      "lastRank": 608,
+      "lastAverage": 10.01,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-PS",
+      "bacType": "LO",
+      "totalOrientations": 5,
+      "lastRank": 135,
+      "lastAverage": 13.47,
+      "isFull": true
+    },
+    {
+      "programCode": "ENS-SVT",
+      "bacType": "SN",
+      "totalOrientations": 19,
+      "lastRank": 1414,
+      "lastAverage": 11.72,
+      "isFull": false
+    },
+    {
+      "programCode": "ENSSS-TC",
+      "bacType": "M",
+      "totalOrientations": 21,
+      "lastRank": 632,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "ENSSS-TC",
+      "bacType": "SN",
+      "totalOrientations": 277,
+      "lastRank": 1288,
+      "lastAverage": 11.9,
+      "isFull": true
+    },
+    {
+      "programCode": "FCZR-TS",
+      "bacType": "SN",
+      "totalOrientations": 1,
+      "lastRank": 187,
+      "lastAverage": 15.16,
+      "isFull": true
+    },
+    {
+      "programCode": "FMPOS-MED",
+      "bacType": "M",
+      "totalOrientations": 42,
+      "lastRank": 177,
+      "lastAverage": 13.02,
+      "isFull": true
+    },
+    {
+      "programCode": "FMPOS-MED",
+      "bacType": "SN",
+      "totalOrientations": 242,
+      "lastRank": 317,
+      "lastAverage": 14.4,
+      "isFull": true
+    },
+    {
+      "programCode": "FMPOS-MEDD",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 196,
+      "lastAverage": 12.78,
+      "isFull": true
+    },
+    {
+      "programCode": "FMPOS-MEDD",
+      "bacType": "SN",
+      "totalOrientations": 25,
+      "lastRank": 352,
+      "lastAverage": 14.26,
+      "isFull": true
+    },
+    {
+      "programCode": "FMPOS-PHC",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 317,
+      "lastAverage": 11.6,
+      "isFull": true
+    },
+    {
+      "programCode": "FMPOS-PHC",
+      "bacType": "SN",
+      "totalOrientations": 40,
+      "lastRank": 441,
+      "lastAverage": 13.91,
+      "isFull": true
+    },
+    {
+      "programCode": "GMC-AR",
+      "bacType": "LO",
+      "totalOrientations": 26,
+      "lastRank": 1623,
+      "lastAverage": 10.33,
+      "isFull": false
+    },
+    {
+      "programCode": "GMC-EI",
+      "bacType": "LO",
+      "totalOrientations": 40,
+      "lastRank": 2451,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "GMC-TI",
+      "bacType": "LO",
+      "totalOrientations": 27,
+      "lastRank": 2823,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "IPGEI-MPSI",
+      "bacType": "M",
+      "totalOrientations": 157,
+      "lastRank": 256,
+      "lastAverage": 12.09,
+      "isFull": false
+    },
+    {
+      "programCode": "ISA-EN",
+      "bacType": "LM",
+      "totalOrientations": 63,
+      "lastRank": 559,
+      "lastAverage": 10.01,
+      "isFull": false
+    },
+    {
+      "programCode": "ISBT-SHBB",
+      "bacType": "SN",
+      "totalOrientations": 33,
+      "lastRank": 1817,
+      "lastAverage": 11.21,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-BA",
+      "bacType": "M",
+      "totalOrientations": 8,
+      "lastRank": 738,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-BA",
+      "bacType": "SN",
+      "totalOrientations": 64,
+      "lastRank": 1635,
+      "lastAverage": 11.43,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-FC",
+      "bacType": "M",
+      "totalOrientations": 8,
+      "lastRank": 588,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-FC",
+      "bacType": "SN",
+      "totalOrientations": 70,
+      "lastRank": 1487,
+      "lastAverage": 11.61,
+      "isFull": true
+    },
+    {
+      "programCode": "ISCAE-GRH",
+      "bacType": "M",
+      "totalOrientations": 2,
+      "lastRank": 730,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-GRH",
+      "bacType": "SN",
+      "totalOrientations": 43,
+      "lastRank": 1859,
+      "lastAverage": 11.16,
+      "isFull": true
+    },
+    {
+      "programCode": "ISCAE-IG",
+      "bacType": "M",
+      "totalOrientations": 26,
+      "lastRank": 755,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "ISCAE-IG",
+      "bacType": "SN",
+      "totalOrientations": 98,
+      "lastRank": 1787,
+      "lastAverage": 11.25,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-SAE",
+      "bacType": "M",
+      "totalOrientations": 1,
+      "lastRank": 325,
+      "lastAverage": 11.5,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-SAE",
+      "bacType": "SN",
+      "totalOrientations": 23,
+      "lastRank": 1886,
+      "lastAverage": 11.12,
+      "isFull": true
+    },
+    {
+      "programCode": "ISCAE-TCM",
+      "bacType": "M",
+      "totalOrientations": 1,
+      "lastRank": 660,
+      "lastAverage": 10.16,
+      "isFull": false
+    },
+    {
+      "programCode": "ISCAE-TCM",
+      "bacType": "SN",
+      "totalOrientations": 40,
+      "lastRank": 1934,
+      "lastAverage": 11.08,
+      "isFull": false
+    },
+    {
+      "programCode": "ISE-GCGP",
+      "bacType": "M",
+      "totalOrientations": 11,
+      "lastRank": 381,
+      "lastAverage": 11.04,
+      "isFull": true
+    },
+    {
+      "programCode": "ISE-GCGP",
+      "bacType": "SN",
+      "totalOrientations": 22,
+      "lastRank": 639,
+      "lastAverage": 13.3,
+      "isFull": false
+    },
+    {
+      "programCode": "ISE-GCGP",
+      "bacType": "TS",
+      "totalOrientations": 10,
+      "lastRank": 39,
+      "lastAverage": 10.38,
+      "isFull": true
+    },
+    {
+      "programCode": "ISE-GEER",
+      "bacType": "M",
+      "totalOrientations": 11,
+      "lastRank": 276,
+      "lastAverage": 11.88,
+      "isFull": true
+    },
+    {
+      "programCode": "ISE-GEER",
+      "bacType": "SN",
+      "totalOrientations": 20,
+      "lastRank": 480,
+      "lastAverage": 13.75,
+      "isFull": true
+    },
+    {
+      "programCode": "ISE-GEER",
+      "bacType": "TS",
+      "totalOrientations": 8,
+      "lastRank": 18,
+      "lastAverage": 11.52,
+      "isFull": false
+    },
+    {
+      "programCode": "ISERI-TC",
+      "bacType": "LO",
+      "totalOrientations": 1121,
+      "lastRank": 2663,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISET-GE",
+      "bacType": "M",
+      "totalOrientations": 4,
+      "lastRank": 472,
+      "lastAverage": 10.25,
+      "isFull": false
+    },
+    {
+      "programCode": "ISET-GE",
+      "bacType": "SN",
+      "totalOrientations": 26,
+      "lastRank": 1652,
+      "lastAverage": 11.39,
+      "isFull": true
+    },
+    {
+      "programCode": "ISET-GR",
+      "bacType": "M",
+      "totalOrientations": 2,
+      "lastRank": 732,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISET-GR",
+      "bacType": "SN",
+      "totalOrientations": 24,
+      "lastRank": 2012,
+      "lastAverage": 11.02,
+      "isFull": false
+    },
+    {
+      "programCode": "ISET-PPV",
+      "bacType": "SN",
+      "totalOrientations": 18,
+      "lastRank": 2093,
+      "lastAverage": 10.95,
+      "isFull": false
+    },
+    {
+      "programCode": "ISET-PSA",
+      "bacType": "SN",
+      "totalOrientations": 18,
+      "lastRank": 2243,
+      "lastAverage": 10.83,
+      "isFull": false
+    },
+    {
+      "programCode": "ISET-STA",
+      "bacType": "SN",
+      "totalOrientations": 20,
+      "lastRank": 2356,
+      "lastAverage": 10.73,
+      "isFull": false
+    },
+    {
+      "programCode": "ISGC-GC",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 421,
+      "lastAverage": 10.63,
+      "isFull": true
+    },
+    {
+      "programCode": "ISGC-GC",
+      "bacType": "SN",
+      "totalOrientations": 44,
+      "lastRank": 1333,
+      "lastAverage": 11.83,
+      "isFull": false
+    },
+    {
+      "programCode": "ISGC-GC",
+      "bacType": "TS",
+      "totalOrientations": 7,
+      "lastRank": 55,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "ISGI-GI",
+      "bacType": "M",
+      "totalOrientations": 24,
+      "lastRank": 626,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISGI-GI",
+      "bacType": "SN",
+      "totalOrientations": 53,
+      "lastRank": 1338,
+      "lastAverage": 11.82,
+      "isFull": true
+    },
+    {
+      "programCode": "ISGI-GI",
+      "bacType": "TM",
+      "totalOrientations": 10,
+      "lastRank": 17,
+      "lastAverage": 10.67,
+      "isFull": true
+    },
+    {
+      "programCode": "ISGI-GI",
+      "bacType": "TS",
+      "totalOrientations": 9,
+      "lastRank": 52,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISGM-GM",
+      "bacType": "M",
+      "totalOrientations": 14,
+      "lastRank": 396,
+      "lastAverage": 10.9,
+      "isFull": true
+    },
+    {
+      "programCode": "ISGM-GM",
+      "bacType": "SN",
+      "totalOrientations": 36,
+      "lastRank": 1033,
+      "lastAverage": 12.35,
+      "isFull": false
+    },
+    {
+      "programCode": "ISGM-GM",
+      "bacType": "TM",
+      "totalOrientations": 5,
+      "lastRank": 6,
+      "lastAverage": 11.83,
+      "isFull": true
+    },
+    {
+      "programCode": "ISGM-GM",
+      "bacType": "TS",
+      "totalOrientations": 7,
+      "lastRank": 17,
+      "lastAverage": 11.65,
+      "isFull": true
+    },
+    {
+      "programCode": "ISJS-STAPS",
+      "bacType": "SN",
+      "totalOrientations": 21,
+      "lastRank": 2550,
+      "lastAverage": 10.58,
+      "isFull": false
+    },
+    {
+      "programCode": "ISJS-STASE",
+      "bacType": "LM",
+      "totalOrientations": 29,
+      "lastRank": 1561,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISJS-STASE",
+      "bacType": "LO",
+      "totalOrientations": 15,
+      "lastRank": 1784,
+      "lastAverage": 10.13,
+      "isFull": true
+    },
+    {
+      "programCode": "ISPLTI-ARFR",
+      "bacType": "LM",
+      "totalOrientations": 24,
+      "lastRank": 1656,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISPLTI-ARFR",
+      "bacType": "SN",
+      "totalOrientations": 9,
+      "lastRank": 2723,
+      "lastAverage": 10.45,
+      "isFull": false
+    },
+    {
+      "programCode": "ISPLTI-ENAR",
+      "bacType": "LM",
+      "totalOrientations": 15,
+      "lastRank": 300,
+      "lastAverage": 10.64,
+      "isFull": false
+    },
+    {
+      "programCode": "ISPLTI-ENAR",
+      "bacType": "SN",
+      "totalOrientations": 15,
+      "lastRank": 2798,
+      "lastAverage": 10.4,
+      "isFull": false
+    },
+    {
+      "programCode": "ISPLTI-ENFR",
+      "bacType": "LM",
+      "totalOrientations": 32,
+      "lastRank": 1164,
+      "lastAverage": 10.57,
+      "isFull": true
+    },
+    {
+      "programCode": "ISPLTI-ENFR",
+      "bacType": "SN",
+      "totalOrientations": 17,
+      "lastRank": 2895,
+      "lastAverage": 10.32,
+      "isFull": false
+    },
+    {
+      "programCode": "ISS-STAT",
+      "bacType": "M",
+      "totalOrientations": 39,
+      "lastRank": 505,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISSM-EMEL",
+      "bacType": "M",
+      "totalOrientations": 2,
+      "lastRank": 745,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISSM-EMEL",
+      "bacType": "SN",
+      "totalOrientations": 23,
+      "lastRank": 2515,
+      "lastAverage": 10.61,
+      "isFull": true
+    },
+    {
+      "programCode": "ISSM-LGP",
+      "bacType": "M",
+      "totalOrientations": 7,
+      "lastRank": 736,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISSM-LGP",
+      "bacType": "SN",
+      "totalOrientations": 21,
+      "lastRank": 2016,
+      "lastAverage": 11.02,
+      "isFull": true
+    },
+    {
+      "programCode": "ISSM-SHIP",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 758,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "ISSM-SHIP",
+      "bacType": "SN",
+      "totalOrientations": 18,
+      "lastRank": 2693,
+      "lastAverage": 10.47,
+      "isFull": false
+    },
+    {
+      "programCode": "NBS-SB",
+      "bacType": "M",
+      "totalOrientations": 16,
+      "lastRank": 655,
+      "lastAverage": 10.27,
+      "isFull": false
+    },
+    {
+      "programCode": "NBS-SB",
+      "bacType": "SN",
+      "totalOrientations": 72,
+      "lastRank": 1151,
+      "lastAverage": 12.1,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-DSI",
+      "bacType": "M",
+      "totalOrientations": 33,
+      "lastRank": 418,
+      "lastAverage": 10.7,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-DSI",
+      "bacType": "SN",
+      "totalOrientations": 49,
+      "lastRank": 483,
+      "lastAverage": 13.74,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-DWM",
+      "bacType": "M",
+      "totalOrientations": 10,
+      "lastRank": 427,
+      "lastAverage": 10.58,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-DWM",
+      "bacType": "SN",
+      "totalOrientations": 15,
+      "lastRank": 544,
+      "lastAverage": 13.54,
+      "isFull": false
+    },
+    {
+      "programCode": "SUPNUM-IDS",
+      "bacType": "M",
+      "totalOrientations": 28,
+      "lastRank": 459,
+      "lastAverage": 10.34,
+      "isFull": false
+    },
+    {
+      "programCode": "SUPNUM-ISCA",
+      "bacType": "M",
+      "totalOrientations": 10,
+      "lastRank": 420,
+      "lastAverage": 10.64,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-ISCA",
+      "bacType": "SN",
+      "totalOrientations": 18,
+      "lastRank": 543,
+      "lastAverage": 13.55,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-RSS",
+      "bacType": "M",
+      "totalOrientations": 11,
+      "lastRank": 295,
+      "lastAverage": 11.73,
+      "isFull": true
+    },
+    {
+      "programCode": "SUPNUM-RSS",
+      "bacType": "SN",
+      "totalOrientations": 18,
+      "lastRank": 413,
+      "lastAverage": 13.99,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFDEG-DAMP",
+      "bacType": "LA",
+      "totalOrientations": 1,
+      "lastRank": 11,
+      "lastAverage": 10.77,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFDEG-DAMP",
+      "bacType": "LM",
+      "totalOrientations": 21,
+      "lastRank": 401,
+      "lastAverage": 10.21,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFDEG-DMH",
+      "bacType": "LA",
+      "totalOrientations": 8,
+      "lastRank": 12,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFDEG-DMH",
+      "bacType": "LM",
+      "totalOrientations": 19,
+      "lastRank": 361,
+      "lastAverage": 10.36,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFDEG-GAPM",
+      "bacType": "SN",
+      "totalOrientations": 23,
+      "lastRank": 2914,
+      "lastAverage": 10.31,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFDEG-GREL",
+      "bacType": "SN",
+      "totalOrientations": 16,
+      "lastRank": 3004,
+      "lastAverage": 10.25,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFSHS-MMP",
+      "bacType": "LM",
+      "totalOrientations": 43,
+      "lastRank": 1748,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFSHS-MMP",
+      "bacType": "SN",
+      "totalOrientations": 5,
+      "lastRank": 3022,
+      "lastAverage": 10.24,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-DSI",
+      "bacType": "M",
+      "totalOrientations": 21,
+      "lastRank": 693,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-GEER",
+      "bacType": "M",
+      "totalOrientations": 13,
+      "lastRank": 627,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFST-GEER",
+      "bacType": "SN",
+      "totalOrientations": 25,
+      "lastRank": 1609,
+      "lastAverage": 11.46,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-GEER",
+      "bacType": "TM",
+      "totalOrientations": 1,
+      "lastRank": 20,
+      "lastAverage": 10.45,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFST-GEER",
+      "bacType": "TS",
+      "totalOrientations": 3,
+      "lastRank": 26,
+      "lastAverage": 11.08,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-GEM",
+      "bacType": "M",
+      "totalOrientations": 12,
+      "lastRank": 719,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFST-GEM",
+      "bacType": "SN",
+      "totalOrientations": 42,
+      "lastRank": 2417,
+      "lastAverage": 10.69,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-GPD",
+      "bacType": "SN",
+      "totalOrientations": 22,
+      "lastRank": 2851,
+      "lastAverage": 10.36,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFST-GPD",
+      "bacType": "TM",
+      "totalOrientations": 3,
+      "lastRank": 34,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNDBFST-GPD",
+      "bacType": "TS",
+      "totalOrientations": 1,
+      "lastRank": 29,
+      "lastAverage": 10.87,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-IA",
+      "bacType": "M",
+      "totalOrientations": 21,
+      "lastRank": 586,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNDBFST-SDS",
+      "bacType": "M",
+      "totalOrientations": 17,
+      "lastRank": 753,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFEG-EGGE",
+      "bacType": "LO",
+      "totalOrientations": 535,
+      "lastRank": 4218,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFEG-EGGE",
+      "bacType": "SN",
+      "totalOrientations": 2060,
+      "lastRank": 8043,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFEG-GBA",
+      "bacType": "M",
+      "totalOrientations": 2,
+      "lastRank": 673,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFEG-GBA",
+      "bacType": "SN",
+      "totalOrientations": 216,
+      "lastRank": 3860,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFEG-GFC",
+      "bacType": "M",
+      "totalOrientations": 2,
+      "lastRank": 741,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFEG-GFC",
+      "bacType": "SN",
+      "totalOrientations": 228,
+      "lastRank": 3221,
+      "lastAverage": 10.12,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFEG-GRH",
+      "bacType": "SN",
+      "totalOrientations": 206,
+      "lastRank": 4686,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-CN",
+      "bacType": "LM",
+      "totalOrientations": 80,
+      "lastRank": 1566,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-CN",
+      "bacType": "LO",
+      "totalOrientations": 43,
+      "lastRank": 1442,
+      "lastAverage": 10.52,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-DL",
+      "bacType": "LM",
+      "totalOrientations": 62,
+      "lastRank": 1947,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-DL",
+      "bacType": "LO",
+      "totalOrientations": 34,
+      "lastRank": 2850,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-DL",
+      "bacType": "SN",
+      "totalOrientations": 5,
+      "lastRank": 4010,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-EAR",
+      "bacType": "LM",
+      "totalOrientations": 88,
+      "lastRank": 1041,
+      "lastAverage": 10.91,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-EAR",
+      "bacType": "LO",
+      "totalOrientations": 62,
+      "lastRank": 943,
+      "lastAverage": 11.21,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-EDD",
+      "bacType": "LM",
+      "totalOrientations": 63,
+      "lastRank": 1317,
+      "lastAverage": 10.25,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-EDD",
+      "bacType": "LO",
+      "totalOrientations": 32,
+      "lastRank": 1571,
+      "lastAverage": 10.37,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-EDD",
+      "bacType": "SN",
+      "totalOrientations": 7,
+      "lastRank": 4406,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-EN",
+      "bacType": "LM",
+      "totalOrientations": 141,
+      "lastRank": 1343,
+      "lastAverage": 10.2,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-EN",
+      "bacType": "LO",
+      "totalOrientations": 47,
+      "lastRank": 1015,
+      "lastAverage": 11.09,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-ES",
+      "bacType": "LA",
+      "totalOrientations": 3,
+      "lastRank": 5,
+      "lastAverage": 12.08,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-ES",
+      "bacType": "LM",
+      "totalOrientations": 45,
+      "lastRank": 1738,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-ES",
+      "bacType": "LO",
+      "totalOrientations": 2,
+      "lastRank": 120,
+      "lastAverage": 13.58,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-FR",
+      "bacType": "LM",
+      "totalOrientations": 32,
+      "lastRank": 2017,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-FR",
+      "bacType": "LO",
+      "totalOrientations": 40,
+      "lastRank": 4199,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-GEO",
+      "bacType": "LM",
+      "totalOrientations": 52,
+      "lastRank": 1842,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-GEO",
+      "bacType": "LO",
+      "totalOrientations": 41,
+      "lastRank": 3599,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-GEO",
+      "bacType": "SN",
+      "totalOrientations": 44,
+      "lastRank": 8436,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-HST",
+      "bacType": "LM",
+      "totalOrientations": 106,
+      "lastRank": 2009,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-HST",
+      "bacType": "LO",
+      "totalOrientations": 98,
+      "lastRank": 3314,
+      "lastAverage": 10.42,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-LNL",
+      "bacType": "LM",
+      "totalOrientations": 5,
+      "lastRank": 1929,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-LNL",
+      "bacType": "LO",
+      "totalOrientations": 24,
+      "lastRank": 4209,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-PH",
+      "bacType": "LM",
+      "totalOrientations": 82,
+      "lastRank": 2002,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-PH",
+      "bacType": "LO",
+      "totalOrientations": 90,
+      "lastRank": 4187,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-SOC",
+      "bacType": "LM",
+      "totalOrientations": 69,
+      "lastRank": 2013,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-SOC",
+      "bacType": "LO",
+      "totalOrientations": 39,
+      "lastRank": 2684,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-SS",
+      "bacType": "LM",
+      "totalOrientations": 42,
+      "lastRank": 1993,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFLSH-SS",
+      "bacType": "LO",
+      "totalOrientations": 20,
+      "lastRank": 2948,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-TR",
+      "bacType": "LM",
+      "totalOrientations": 83,
+      "lastRank": 1917,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFLSH-TR",
+      "bacType": "LO",
+      "totalOrientations": 15,
+      "lastRank": 1773,
+      "lastAverage": 10.14,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFSJP-DA",
+      "bacType": "LM",
+      "totalOrientations": 511,
+      "lastRank": 2018,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFSJP-DA",
+      "bacType": "LO",
+      "totalOrientations": 1483,
+      "lastRank": 4217,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFSJP-DF",
+      "bacType": "LM",
+      "totalOrientations": 13,
+      "lastRank": 1830,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFSJP-DF",
+      "bacType": "SN",
+      "totalOrientations": 125,
+      "lastRank": 8810,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-ABC",
+      "bacType": "SN",
+      "totalOrientations": 118,
+      "lastRank": 2568,
+      "lastAverage": 10.56,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-BMP",
+      "bacType": "SN",
+      "totalOrientations": 748,
+      "lastRank": 7060,
+      "lastAverage": 10.06,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-BOE",
+      "bacType": "SN",
+      "totalOrientations": 686,
+      "lastRank": 8807,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-CHM",
+      "bacType": "SN",
+      "totalOrientations": 345,
+      "lastRank": 8809,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-DAII",
+      "bacType": "M",
+      "totalOrientations": 8,
+      "lastRank": 740,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-DAII",
+      "bacType": "SN",
+      "totalOrientations": 86,
+      "lastRank": 3198,
+      "lastAverage": 10.13,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-DAII",
+      "bacType": "TM",
+      "totalOrientations": 5,
+      "lastRank": 43,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-DAII",
+      "bacType": "TS",
+      "totalOrientations": 4,
+      "lastRank": 63,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-EEA",
+      "bacType": "M",
+      "totalOrientations": 7,
+      "lastRank": 734,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-EEA",
+      "bacType": "SN",
+      "totalOrientations": 73,
+      "lastRank": 4061,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-EEA",
+      "bacType": "TM",
+      "totalOrientations": 10,
+      "lastRank": 64,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-EEA",
+      "bacType": "TS",
+      "totalOrientations": 11,
+      "lastRank": 70,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-GAGM",
+      "bacType": "M",
+      "totalOrientations": 4,
+      "lastRank": 752,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-GAGM",
+      "bacType": "SN",
+      "totalOrientations": 244,
+      "lastRank": 6090,
+      "lastAverage": 10.83,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-GAGM",
+      "bacType": "TM",
+      "totalOrientations": 4,
+      "lastRank": 67,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-GFGS",
+      "bacType": "SN",
+      "totalOrientations": 346,
+      "lastRank": 8691,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-IPG",
+      "bacType": "M",
+      "totalOrientations": 6,
+      "lastRank": 440,
+      "lastAverage": 10.46,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-IPG",
+      "bacType": "SN",
+      "totalOrientations": 58,
+      "lastRank": 1017,
+      "lastAverage": 12.39,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-IPG",
+      "bacType": "TM",
+      "totalOrientations": 5,
+      "lastRank": 22,
+      "lastAverage": 10.18,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-MA",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 680,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-MA",
+      "bacType": "SN",
+      "totalOrientations": 34,
+      "lastRank": 4104,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-MA",
+      "bacType": "TM",
+      "totalOrientations": 1,
+      "lastRank": 31,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-MI",
+      "bacType": "M",
+      "totalOrientations": 17,
+      "lastRank": 731,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-MI",
+      "bacType": "SN",
+      "totalOrientations": 45,
+      "lastRank": 2444,
+      "lastAverage": 10.66,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-MI",
+      "bacType": "TM",
+      "totalOrientations": 5,
+      "lastRank": 65,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-MIAGE",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 747,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-MIAGE",
+      "bacType": "SN",
+      "totalOrientations": 102,
+      "lastRank": 3838,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-MIAGE",
+      "bacType": "TM",
+      "totalOrientations": 5,
+      "lastRank": 66,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-MIAGE",
+      "bacType": "TS",
+      "totalOrientations": 1,
+      "lastRank": 66,
+      "lastAverage": 10.11,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-PEPE",
+      "bacType": "SN",
+      "totalOrientations": 150,
+      "lastRank": 6837,
+      "lastAverage": 10.19,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-PF",
+      "bacType": "SN",
+      "totalOrientations": 118,
+      "lastRank": 8808,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-RSC",
+      "bacType": "M",
+      "totalOrientations": 7,
+      "lastRank": 749,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-RSC",
+      "bacType": "SN",
+      "totalOrientations": 98,
+      "lastRank": 3658,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-RSC",
+      "bacType": "TM",
+      "totalOrientations": 1,
+      "lastRank": 32,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-RSC",
+      "bacType": "TS",
+      "totalOrientations": 5,
+      "lastRank": 71,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-SP",
+      "bacType": "SN",
+      "totalOrientations": 142,
+      "lastRank": 8812,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-STANS",
+      "bacType": "SN",
+      "totalOrientations": 114,
+      "lastRank": 5488,
+      "lastAverage": 12.61,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-TASSMQ",
+      "bacType": "SN",
+      "totalOrientations": 72,
+      "lastRank": 6220,
+      "lastAverage": 10.7,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-TPGM",
+      "bacType": "SN",
+      "totalOrientations": 105,
+      "lastRank": 5581,
+      "lastAverage": 11.88,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-TPGM",
+      "bacType": "TM",
+      "totalOrientations": 2,
+      "lastRank": 68,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-TSER",
+      "bacType": "M",
+      "totalOrientations": 5,
+      "lastRank": 756,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-TSER",
+      "bacType": "SN",
+      "totalOrientations": 88,
+      "lastRank": 4155,
+      "lastAverage": 10,
+      "isFull": true
+    },
+    {
+      "programCode": "UNFST-TSER",
+      "bacType": "TM",
+      "totalOrientations": 9,
+      "lastRank": 54,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNFST-TSER",
+      "bacType": "TS",
+      "totalOrientations": 3,
+      "lastRank": 73,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "UNMA-ARC",
+      "bacType": "M",
+      "totalOrientations": 1,
+      "lastRank": 238,
+      "lastAverage": 12.33,
+      "isFull": true
+    },
+    {
+      "programCode": "UNMA-ARC",
+      "bacType": "SN",
+      "totalOrientations": 1,
+      "lastRank": 3,
+      "lastAverage": 17.75,
+      "isFull": true
+    },
+    {
+      "programCode": "UNMA-CPGE",
+      "bacType": "M",
+      "totalOrientations": 12,
+      "lastRank": 87,
+      "lastAverage": 14.3,
+      "isFull": true
+    },
+    {
+      "programCode": "UNMA-IST",
+      "bacType": "M",
+      "totalOrientations": 8,
+      "lastRank": 313,
+      "lastAverage": 11.62,
+      "isFull": false
+    },
+    {
+      "programCode": "UNMA-IST",
+      "bacType": "SN",
+      "totalOrientations": 11,
+      "lastRank": 506,
+      "lastAverage": 13.68,
+      "isFull": true
+    },
+    {
+      "programCode": "UNMA-MG",
+      "bacType": "SN",
+      "totalOrientations": 10,
+      "lastRank": 88,
+      "lastAverage": 15.91,
+      "isFull": false
+    },
+    {
+      "programCode": "UNMA-PH",
+      "bacType": "SN",
+      "totalOrientations": 1,
+      "lastRank": 350,
+      "lastAverage": 14.27,
+      "isFull": false
+    },
+    {
+      "programCode": "UNMA-SAV",
+      "bacType": "SN",
+      "totalOrientations": 2,
+      "lastRank": 1317,
+      "lastAverage": 11.85,
+      "isFull": true
+    },
+    {
+      "programCode": "UNMA-SCG",
+      "bacType": "SN",
+      "totalOrientations": 8,
+      "lastRank": 1030,
+      "lastAverage": 12.36,
+      "isFull": false
+    },
+    {
+      "programCode": "UNSN-MD",
+      "bacType": "SN",
+      "totalOrientations": 1,
+      "lastRank": 349,
+      "lastAverage": 14.27,
+      "isFull": true
+    },
+    {
+      "programCode": "UNSN-MG",
+      "bacType": "SN",
+      "totalOrientations": 11,
+      "lastRank": 342,
+      "lastAverage": 14.29,
+      "isFull": false
+    },
+    {
+      "programCode": "UNTN-LO",
+      "bacType": "LM",
+      "totalOrientations": 2,
+      "lastRank": 48,
+      "lastAverage": 12.85,
+      "isFull": false
+    },
+    {
+      "programCode": "UNTN-LO",
+      "bacType": "LO",
+      "totalOrientations": 2,
+      "lastRank": 50,
+      "lastAverage": 14.48,
+      "isFull": false
+    },
+    {
+      "programCode": "UNTN-LO",
+      "bacType": "M",
+      "totalOrientations": 4,
+      "lastRank": 374,
+      "lastAverage": 11.12,
+      "isFull": true
+    },
+    {
+      "programCode": "UNTN-LO",
+      "bacType": "SN",
+      "totalOrientations": 23,
+      "lastRank": 1562,
+      "lastAverage": 11.52,
+      "isFull": false
+    },
+    {
+      "programCode": "UNTN-LO",
+      "bacType": "TM",
+      "totalOrientations": 1,
+      "lastRank": 2,
+      "lastAverage": 13.41,
+      "isFull": true
+    },
+    {
+      "programCode": "UNTN-LO",
+      "bacType": "TS",
+      "totalOrientations": 1,
+      "lastRank": 3,
+      "lastAverage": 13.53,
+      "isFull": true
+    },
+    {
+      "programCode": "UNTN-MG",
+      "bacType": "SN",
+      "totalOrientations": 5,
+      "lastRank": 39,
+      "lastAverage": 16.57,
+      "isFull": true
+    },
+    {
+      "programCode": "USIAFA-EP",
+      "bacType": "LM",
+      "totalOrientations": 21,
+      "lastRank": 1329,
+      "lastAverage": 10.22,
+      "isFull": true
+    },
+    {
+      "programCode": "USIAFA-HC",
+      "bacType": "LM",
+      "totalOrientations": 18,
+      "lastRank": 1013,
+      "lastAverage": 11.02,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFA-LLA",
+      "bacType": "LM",
+      "totalOrientations": 20,
+      "lastRank": 603,
+      "lastAverage": 10.01,
+      "isFull": true
+    },
+    {
+      "programCode": "USIAFA-MC",
+      "bacType": "LM",
+      "totalOrientations": 11,
+      "lastRank": 638,
+      "lastAverage": 10.01,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFC-DP",
+      "bacType": "LM",
+      "totalOrientations": 6,
+      "lastRank": 527,
+      "lastAverage": 10.01,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFC-DP",
+      "bacType": "LO",
+      "totalOrientations": 22,
+      "lastRank": 848,
+      "lastAverage": 11.38,
+      "isFull": true
+    },
+    {
+      "programCode": "USIAFC-EI",
+      "bacType": "SN",
+      "totalOrientations": 14,
+      "lastRank": 7158,
+      "lastAverage": 10,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFC-JP",
+      "bacType": "LO",
+      "totalOrientations": 21,
+      "lastRank": 761,
+      "lastAverage": 11.54,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFO-CSSS",
+      "bacType": "LO",
+      "totalOrientations": 23,
+      "lastRank": 1405,
+      "lastAverage": 10.55,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFO-DPI",
+      "bacType": "LO",
+      "totalOrientations": 27,
+      "lastRank": 1760,
+      "lastAverage": 10.16,
+      "isFull": true
+    },
+    {
+      "programCode": "USIAFO-DPPC",
+      "bacType": "LM",
+      "totalOrientations": 6,
+      "lastRank": 649,
+      "lastAverage": 10.01,
+      "isFull": false
+    },
+    {
+      "programCode": "USIAFO-DPPC",
+      "bacType": "LO",
+      "totalOrientations": 19,
+      "lastRank": 1342,
+      "lastAverage": 10.62,
+      "isFull": false
+    }
+  ]
+}
